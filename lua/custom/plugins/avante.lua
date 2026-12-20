@@ -30,13 +30,17 @@ vim.pack.add {
 }
 
 require('avante').setup {
-  -- Set your preferred provider. Defaults are fine for first launch.
-  -- provider = 'claude',
-  -- providers = {
-  --   claude = {
-  --     endpoint = 'https://api.anthropic.com',
-  --     model = 'claude-sonnet-4-20250514',
-  --   },
-  -- },
+  -- Grok / xAI
+  -- Set your key with: export XAI_API_KEY=your-key
+  -- (or AVANTE_XAI_API_KEY for scoped keys)
+  provider = 'xai',
+  providers = {
+    xai = {
+      __inherited_from = 'openai',
+      endpoint = 'https://api.x.ai/v1',
+      model = 'grok-code-fast-1', -- or grok-4, grok-3, etc.
+      api_key_name = 'XAI_API_KEY',
+    },
+  },
   instructions_file = 'avante.md',
 }
