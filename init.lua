@@ -419,8 +419,7 @@ do
 
   -- [[ Colorscheme ]]
   -- Utilitarian pure-primary high-contrast scheme (hard edges, maximum contrast).
-  -- Defined in lua/utilitarian/colorscheme.lua
-  require('utilitarian.colorscheme').setup()
+  -- Defined in colors/utilitarian.lua
   vim.cmd.colorscheme 'utilitarian'
 
   -- Highlight todo, notes, etc in comments
