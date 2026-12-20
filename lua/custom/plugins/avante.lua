@@ -38,7 +38,10 @@ require('avante').setup {
     xai = {
       __inherited_from = 'openai',
       endpoint = 'https://api.x.ai/v1',
-      model = 'grok-code-fast-1', -- or grok-4, grok-3, etc.
+      -- grok-code-fast-1 was retired May 2026.
+      -- Current coding model: grok-build-0.1
+      -- General-purpose flagship: grok-4.3 or grok-4.7
+      model = 'grok-4.3',
       api_key_name = 'XAI_API_KEY',
     },
   },
